@@ -17,3 +17,10 @@
 @media(max-width:850px){.hero-grid{grid-template-columns:1fr}.hero-image{max-width:350px}}
 @media(max-width:600px){.hero-image{max-width:300px}.hero-copy h1{font-size:clamp(2.5rem,11vw,4rem)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.skill,.project{transition:none}}
+
+/* Move profile photograph slightly higher */
+@media (min-width: 851px) {
+  .hero-image {
+    transform: translateY(-65px);
+  }
+}
